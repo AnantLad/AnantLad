@@ -12,8 +12,6 @@
 
 ## 👨‍💻 About Me
 
-🎓 Final Year Information Technology Student
-
 🏫 Government Engineering College, Gandhinagar
 
 🌱 Currently learning
